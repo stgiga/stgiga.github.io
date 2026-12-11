@@ -1,0 +1,135 @@
+Give me a list of Magic 8-Ball answers but for a d120 rather than the d20 inside a regular Magic 8-Ball.
+
+Sure! A standard Magic 8-Ball has 20 answers broken into roughly three categories:
+• Positive (10): e.g., "Yes, definitely", "It is certain"
+• Neutral (5): e.g., "Reply hazy, try again", "Ask again later"
+• Negative (5): e.g., "Don't count on it", "Very doubtful"
+For a d120 version, we’ll scale that up while preserving the same rough proportions:
+• Positive: 60 answers
+• Neutral: 30 answers
+• Negative: 30 answers
+Here’s a list of 120 custom Magic 8-Ball answers for a d120:
+✅ Positive (1–60)
+• It is certain
+• Without a doubt
+• You may rely on it
+• Yes, definitely
+• It is decidedly so
+• As I see it, yes
+• Most likely
+• Outlook good
+• Yes
+• Signs point to yes
+• Absolutely
+• No question about it
+• Definitely yes
+• Sure thing
+• Beyond a doubt
+• Indisputably
+• Yes, with confidence
+• Count on it
+• Affirmative
+• Totally
+• By all means
+• You got it
+• For sure
+• Indeed
+• Obviously
+• Everything points to yes
+• Green light ahead
+• Full steam yes
+• 100% yes
+• Positively
+• Why not?
+• The universe agrees
+• Naturally
+• Very likely
+• No obstacles ahead
+• Looking good
+• Clear path
+• Stars align
+• Universe says yes
+• My circuits say yes
+• Yep
+• Thumbs up
+• Sounds like a plan
+• That’s a yes from me
+• Favorable outcome
+• Looks promising
+• Winds are favorable
+• I’d bet on it
+• All signs say yes
+• Of course
+• Almost guaranteed
+• Every indication says yes
+• You’re on the right track
+• Surely
+• Yes, go ahead
+• You're in luck
+• Destiny says yes
+• Probability is high
+• Conditions are perfect
+• That’s affirmative
+❔ Neutral (61–90)
+• Reply hazy, try again
+• Ask again later
+• Better not tell you now
+• Cannot predict now
+• Concentrate and ask again
+• Unclear at the moment
+• Outcome uncertain
+• Flip a coin
+• It’s anyone’s guess
+• Not sure—try again
+• I’m processing…
+• Foggy outlook
+• Mood pending
+• Restate your question
+• Response not available
+• Thinking...
+• Hard to say
+• That depends
+• Undetermined
+• Could go either way
+• The mist is thick
+• Wait and see
+• Details murky
+• Ask again in a moment
+• Cloudy judgment
+• Cannot compute answer
+• Give it time
+• Maybe, maybe not
+• Unknown factors involved
+• Vibes unclear
+❌ Negative (91–120)
+• Don’t count on it
+• My reply is no
+• My sources say no
+• Outlook not so good
+• Very doubtful
+• Definitely not
+• The odds are against it
+• Nope
+• I wouldn’t bet on it
+• All signs say no
+• No way
+• Unfavorable outcome
+• Nah
+• No chance
+• Denied
+• It’s not looking good
+• Absolutely not
+• Strongly doubtful
+• Rejected
+• No, and don’t ask again
+• Doesn’t look like it
+• In your dreams
+• The stars say no
+• Reality says no
+• Do not proceed
+• The answer is no
+• Hard no
+• Not this time
+• Save yourself the trouble
+• Negative—on all levels
+Let me know if you'd like a printable version or a randomizer app version!

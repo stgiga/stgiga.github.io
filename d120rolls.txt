@@ -1,0 +1,5 @@
+Also the d120 can be used to do rolls of
+
+d2, d3, d4, d5, d6, d7, d8, d9 (according to one YouTube commenter, @deepskyfrontier; rounding is your friend), d10, d11, d12, d13, d14, d15, d16, d17, d20, d24, d30, d40, d60, and d100 dice, in addition to its role as a d120
+
+Not counting stuff  like splitting the d100 into a d50 (and making THAT work as a d48) or excessive nested re-rolls (d16 has a table so the d17 method doesn't count against it) or wasteful blanks, or doing subtraction like making a d19 out of a d20 by re-rolling a 20. Or a d18 out of that by getting rid of d19+.
