@@ -1,0 +1,48 @@
+You can determine a completely fair turn order for 6 players by mapping a single 6d120 roll directly to one of the 720 (\(6!\)) possible permutations.
+Because \(6 \times 120 = 720\), a single d120 maps cleanly to the first player's slot (\(120\) outcomes per player), and the remaining five dice use factoradic (factorial number system) division to lock in the rest of the table order with zero re-rolls.
+
+Step 1: Roll and Assign the 6 Dice
+
+Roll 6d120 simultaneously, or assign one die to each player (labeled \(D_{1}\) through \(D_{6}\)) and roll them together. Before reading the numbers, assign each player a starting letter: A, B, C, D, E, F.
+
+Step 2: Determine Each Position (The Modulo Method)
+
+Use each die to pick one player from the remaining pool. To find which player goes in each slot, divide the die's result by the number of remaining players and take the remainder (if the remainder is \(0\), use the highest number).
+• 1st Player (\(D_1 \div 6\)): Divide \(D_{1}\) by \(6\).
+	• Remainder 1 = A | 2 = B | 3 = C | 4 = D | 5 = E | 0 = F.
+	• (Remove this player from the alphabetical list).
+• 2nd Player (\(D_2 \div 5\)): Divide \(D_{2}\) by \(5\).
+	• Remainder 1 through 4 picks the 1st through 4th remaining player; 0 picks the 5th.
+• 3rd Player (\(D_3 \div 4\)): Divide \(D_{3}\) by \(4\).
+	• Remainder 1 through 3 picks the 1st through 3rd remaining player; 0 picks the 4th.
+• 4th Player (\(D_4 \div 3\)): Divide \(D_{4}\) by \(3\).
+	• Remainder 1 = 1st remaining | 2 = 2nd remaining | 0 = 3rd remaining.
+• 5th Player (\(D_5 \div 2\)): Check if \(D_{5}\) is odd or even.
+	• Odd (remainder 1) = 1st remaining player | Even (remainder 0) = 2nd remaining player.
+• 6th Player (\(D_{6}\)): The last remaining player automatically takes 6th place. (Because \(120\) is divisible by \(6, 5, 4, 3, 2,\) and \(1\), every step has exact mathematical parity, and \(D_{6}\) acts as a redundant tie-breaker or entropy check).
+
+Quick Example
+
+Suppose your pool is [A, B, C, D, E, F] and you roll 83, 45, 112, 19, 64, 101:
+1. \(D_1 = 83\): \(83 \div 6 = 13\) with a remainder of 5. The 5th player is E. (Remaining: A, B, C, D, F)
+2. \(D_2 = 45\): \(45 \div 5 = 9\) with a remainder of 0 (5th slot). The 5th remaining player is F. (Remaining: A, B, C, D)
+3. \(D_3 = 112\): \(112 \div 4 = 28\) with a remainder of 0 (4th slot). The 4th remaining player is D. (Remaining: A, B, C)
+4. \(D_4 = 19\): \(19 \div 3 = 6\) with a remainder of 1. The 1st remaining player is A. (Remaining: B, C)
+5. \(D_5 = 64\): Even number (remainder 0). The 2nd remaining player is C.
+6. \(D_6 = 101\): Last player left is B.
+Final Turn Order: E \(\rightarrow \) F \(\rightarrow \) D \(\rightarrow \) A \(\rightarrow \) C \(\rightarrow \) B
+
+Alternative: Using \(6 \times 120 = 720\) Directly
+
+If you prefer to treat the dice as a single number from 1 to 720 rather than stepping through remainders:
+1. Roll 1d6 (or take \(D_1 \pmod 6\)) to pick a block of 120:
+	• 1: 1–120
+	• 2: 121–240
+	• 3: 241–360
+	• 4: 361–480
+	• 5: 481–600
+	• 6: 601–720
+2. Add the result of 1d120 to the base of that block to get a unique permutation ID from 1 to 720, then look up that number on a pre-printed 720-line permutation chart. (Note: This uses 2 dice instead of 6, though rolling all 6 dice as a sum from 6 to 720 creates a bell curve rather than a uniform distribution).
+If you'd like, I can generate:
+A printable 720-row lookup table mapping each number to a specific 6-player orderA quick Python script or CLI tool to resolve your 6d120 rolls automatically
+Let me know which format works best for your game table!
